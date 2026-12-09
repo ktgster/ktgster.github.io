@@ -701,6 +701,73 @@
     .arch-group .sec-header { margin-bottom: 16px; }
     .arch-group .sec-title { font-size: 11px; color: var(--text); }
 
+    /* ── FEATURED PROJECT ── */
+    .feat-card {
+      position: relative;
+      padding: 24px 26px 22px 28px;
+      border: 1px solid var(--border2);
+      border-radius: 4px;
+      background: var(--bg2);
+      overflow: hidden;
+      transition: background 0.2s;
+    }
+    .feat-card:hover { background: var(--bg3); }
+    .feat-card::before {
+      content: '';
+      position: absolute;
+      left: 0; top: 0; bottom: 0;
+      width: 2px;
+      background: var(--cyan);
+      box-shadow: 0 0 10px var(--cyan);
+    }
+    .feat-top {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 16px;
+      margin-bottom: 6px;
+    }
+    .feat-label {
+      font-size: 10px;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--cyan);
+    }
+    .feat-year { font-size: 10px; color: var(--muted); letter-spacing: 0.08em; }
+    .feat-title {
+      font-family: 'Syne', sans-serif;
+      font-size: 20px;
+      font-weight: 700;
+      color: var(--white);
+      margin-bottom: 4px;
+    }
+    .feat-repo { font-size: 11px; color: var(--muted); margin-bottom: 14px; }
+    .feat-repo span { color: var(--green); }
+    .feat-text {
+      font-size: 12.5px;
+      line-height: 1.8;
+      color: var(--text);
+      max-width: 80ch;
+      margin-bottom: 16px;
+    }
+    .feat-text strong { color: var(--white); font-weight: 500; }
+    .feat-topics {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-bottom: 18px;
+    }
+    .feat-topic {
+      font-size: 10px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--muted);
+      border: 1px solid var(--border);
+      padding: 2px 9px;
+      border-radius: 2px;
+    }
+    .feat-links { display: flex; gap: 8px; flex-wrap: wrap; }
+
     /* ── FOOTER ── */
     footer {
       border-top: 1px solid var(--border);
@@ -732,6 +799,8 @@
       .ach-year { display: none; }
       .edu-card { grid-template-columns: 36px 1fr; }
       .math-grid { grid-template-columns: 1fr; }
+      .feat-card { padding: 20px 18px 18px 20px; }
+      .feat-title { font-size: 17px; }
       .edu-right { grid-column: 2; align-items: flex-start; flex-direction: row; padding-top: 0; }
       footer { flex-direction: column; gap: 8px; text-align: center; }
     }
@@ -1092,10 +1161,49 @@
     </div>
   </section>
 
-  <!-- ══ PROJECT ARCHIVE (collapsed) ══ -->
+  <!-- ══ FEATURED PROJECT ══ -->
   <section>
     <div class="sec-header">
       <span class="sec-num">07</span>
+      <span class="sec-title">Featured Project</span>
+      <div class="sec-line"></div>
+    </div>
+    <div class="feat-card">
+      <div class="feat-top">
+        <span class="feat-label">Open-source learning resource</span>
+        <span class="feat-year">2026</span>
+      </div>
+      <div class="feat-title">Physics ML: the Classic Examples</div>
+      <div class="feat-repo"><span>$</span> git clone github.com/ktgster/physics-informed-ml</div>
+      <p class="feat-text">
+        <strong>21 Jupyter notebooks</strong> giving a broad overview of physics-informed and scientific machine learning, each method taught with the <strong>classic example it was originally introduced with</strong>. General-purpose ML learns patterns from data alone; physics and engineering problems also have to respect conservation laws and differential equations. These notebooks show how embedding that knowledge makes models more interpretable, data-efficient and robust. Built with AI assistance; every notebook run, reviewed and curated by me.
+      </p>
+      <div class="feat-topics">
+        <span class="feat-topic">PINNs</span>
+        <span class="feat-topic">Neural Operators (FNO, DeepONet)</span>
+        <span class="feat-topic">SINDy</span>
+        <span class="feat-topic">Neural ODEs &amp; UDEs</span>
+        <span class="feat-topic">POD / DMD</span>
+        <span class="feat-topic">Kalman Filters &amp; EnKF</span>
+        <span class="feat-topic">Gaussian Processes &amp; BO</span>
+        <span class="feat-topic">Graph Neural Networks</span>
+        <span class="feat-topic">Symbolic Regression</span>
+        <span class="feat-topic">Symmetry &amp; HNNs</span>
+        <span class="feat-topic">FFT &amp; Vibration</span>
+        <span class="feat-topic">Diffusion &amp; Flows</span>
+        <span class="feat-topic">DeepXDE · PySINDy · PhysicsNeMo</span>
+      </div>
+      <div class="feat-links">
+        <a class="ach-link" href="https://github.com/ktgster/physics-informed-ml" target="_blank">GitHub ↗</a>
+        <a class="ach-link" href="https://github.com/ktgster/physics-informed-ml/tree/main/notebooks" target="_blank">Notebooks ↗</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ PROJECT ARCHIVE (collapsed) ══ -->
+  <section>
+    <div class="sec-header">
+      <span class="sec-num">08</span>
       <span class="sec-title">Project Archive</span>
       <div class="sec-line"></div>
     </div>
